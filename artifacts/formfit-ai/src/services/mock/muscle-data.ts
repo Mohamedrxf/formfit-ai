@@ -1,0 +1,58 @@
+import { MuscleGroup } from '@/types';
+
+export const mockMuscles: MuscleGroup[] = [
+  {
+    id: 'chest',
+    name: 'Chest',
+    group: 'Upper body',
+    volume: '12 sets',
+    trend: '+8%',
+    color: '#baff45',
+    exercises: ['Barbell bench press', 'Incline dumbbell press', 'Cable fly'],
+  },
+  {
+    id: 'back',
+    name: 'Back',
+    group: 'Upper body',
+    volume: '15 sets',
+    trend: '+12%',
+    color: '#7fe7d6',
+    exercises: ['Neutral-grip pull-up', 'Seated cable row', 'Lat pulldown'],
+  },
+  {
+    id: 'shoulders',
+    name: 'Shoulders',
+    group: 'Upper body',
+    volume: '10 sets',
+    trend: '+5%',
+    color: '#93a8ff',
+    exercises: ['Standing overhead press', 'Lateral raise', 'Rope face pull'],
+  },
+  {
+    id: 'quads',
+    name: 'Quads',
+    group: 'Lower body',
+    volume: '14 sets',
+    trend: '+18%',
+    color: '#f5b35e',
+    exercises: ['Front squat', 'Bulgarian split squat', 'Leg press'],
+  },
+  {
+    id: 'glutes',
+    name: 'Glutes',
+    group: 'Lower body',
+    volume: '12 sets',
+    trend: '+14%',
+    color: '#e99dce',
+    exercises: ['Romanian deadlift', 'Hip thrust', 'Bulgarian split squat'],
+  },
+  {
+    id: 'core',
+    name: 'Core',
+    group: 'Trunk',
+    volume: '8 sets',
+    trend: '+9%',
+    color: '#c6d0d4',
+    exercises: ['Hollow body hold', 'Pallof press', 'Dead bug'],
+  },
+];

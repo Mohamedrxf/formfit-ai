@@ -2,7 +2,7 @@ import express, { type Express } from "express";
 import cors from "cors";
 import pinoHttp from "pino-http";
 import router from "./routes";
-import { logger } from "./lib/logger";
+import { logger, logApiRequest, logApiError } from "./lib/logger";
 
 const app: Express = express();
 
@@ -28,6 +28,22 @@ app.use(
 app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+
+// Request timing middleware
+app.use((req, res, next) => {
+  const start = Date.now();
+  res.on('finish', () => {
+    const duration = Date.now() - start;
+    logApiRequest(req.method, req.path, res.statusCode, duration);
+  });
+  next();
+});
+
+// Error handling middleware
+app.use((err, req, res, next) => {
+  logApiError(req.method, req.path, err, res.statusCode);
+  res.status(500).json({ error: 'Internal server error' });
+});
 
 app.use("/api", router);
 
