@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "FORMFIT AI"
+description = "A premium AI fitness coach prototype that helps users plan workouts, learn exercise form, explore muscle anatomy, organize nutrition, and track measurable progress with realistic local demo data."
+version = "1.0.0"
+id = "artifacts/formfit-ai"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21196
+
+[services.development]
+run = "pnpm --filter @workspace/formfit-ai run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/formfit-ai", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/formfit-ai/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21196"
+BASE_PATH = "/"

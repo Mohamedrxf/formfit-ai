@@ -1,0 +1,1193 @@
+# FORMFIT AI — AI FITNESS COACH PLATFORM
+
+Build a premium, production-quality fitness web application called **FORMFIT AI**.
+
+## PRODUCT VISION
+
+FORMFIT AI is an intelligent personal fitness platform designed to help users understand:
+
+* What workouts they should perform
+* Which muscle groups they are training
+* How to perform every exercise correctly
+* How many sets, reps and rest periods to use
+* How to structure their weekly workout split
+* How much cardio to perform
+* How to approach nutrition for different fitness goals
+* How to track workout and body-progress
+* How to progressively improve their training
+
+The key differentiator is the **AI FORM COACH**.
+
+Instead of simply showing an exercise GIF, the application should provide a futuristic virtual AI trainer that demonstrates and explains exercises step-by-step.
+
+The product should feel like a combination of:
+
+* Personal trainer
+* Workout planner
+* Exercise education platform
+* Nutrition planner
+* Progress tracker
+* AI fitness coach
+* Interactive anatomy learning platform
+
+The application must feel like a serious startup product, not a student dashboard.
+
+---
+
+# 1. DESIGN DIRECTION
+
+Create a premium modern fitness-tech interface.
+
+Visual style:
+
+* Dark-first interface
+* Premium black/charcoal background
+* High contrast typography
+* Electric green or lime accent for fitness/action states
+* White and muted gray text
+* Glassmorphism used selectively
+* Soft gradients
+* Rounded cards
+* Subtle shadows
+* Smooth transitions
+* Micro-interactions
+* Strong visual hierarchy
+* Large athletic typography
+* Minimal clutter
+* High-end SaaS/product aesthetic
+
+Do not make the UI look like a generic admin dashboard.
+
+The design should feel like a futuristic AI fitness product.
+
+Use:
+
+* Inter or similar modern sans-serif typography
+* Large bold headings
+* Compact data labels
+* Monospace typography only for technical metrics where appropriate
+* Consistent 8px spacing system
+* Consistent border radius system
+* Consistent iconography
+
+Use Lucide icons.
+
+---
+
+# 2. APPLICATION STRUCTURE
+
+Create the following major routes:
+
+/dashboard
+/assessment
+/my-plan
+/workouts
+/workouts/:id
+/exercise-library
+/exercise/:id
+/ai-coach
+/muscles
+/muscles/:id
+/nutrition
+/progress
+/profile
+/settings
+
+Create a persistent desktop sidebar and responsive mobile navigation.
+
+Sidebar:
+
+* Dashboard
+* My Plan
+* Today's Workout
+* Exercise Library
+* AI Coach
+* Muscle Anatomy
+* Nutrition
+* Progress
+* Profile
+* Settings
+
+Add a prominent "START WORKOUT" action.
+
+---
+
+# 3. LANDING PAGE
+
+Create a premium landing page before authentication.
+
+Hero:
+
+"Train Smart.
+Move Right.
+Get Stronger."
+
+Subheading:
+
+"Your AI-powered fitness coach for smarter workouts, better form and measurable progress."
+
+Primary CTA:
+
+"Build My Fitness Plan"
+
+Secondary CTA:
+
+"Explore Exercises"
+
+Hero visual:
+
+Create a futuristic AI fitness coach visual using a polished placeholder/3D-inspired composition.
+
+Do not use random stock fitness photography as the primary visual.
+
+Show feature cards:
+
+* AI Form Coach
+* Personalized Workout Plans
+* Muscle Anatomy
+* Smart Nutrition
+* Progress Intelligence
+
+Add a section explaining:
+
+"Most fitness apps tell you what to do.
+FORMFIT AI teaches you how to do it correctly."
+
+---
+
+# 4. ONBOARDING / FITNESS ASSESSMENT
+
+Create a multi-step onboarding experience.
+
+Step 1:
+
+Personal information
+
+* Name
+* Age
+* Height
+* Weight
+
+Step 2:
+
+Fitness experience
+
+* Beginner
+* Intermediate
+* Advanced
+
+Step 3:
+
+Primary goal
+
+* Fat Loss
+* Muscle Gain
+* Body Recomposition
+* Strength
+* Hypertrophy
+* Endurance
+* General Fitness
+
+Step 4:
+
+Training environment
+
+* Commercial Gym
+* Home Gym
+* Bodyweight
+
+Step 5:
+
+Available training days
+
+* 2
+* 3
+* 4
+* 5
+* 6
+
+Step 6:
+
+Preferred workout duration
+
+* 30 minutes
+* 45 minutes
+* 60 minutes
+* 75 minutes
+* 90+ minutes
+
+Step 7:
+
+Diet preference
+
+* Vegetarian
+* Non-Vegetarian
+* Vegan
+* Eggitarian
+* No Preference
+
+Step 8:
+
+Experience and limitations
+
+* Training history
+* Available equipment
+* Optional exercise limitations
+
+At the end show:
+
+"Your personalized fitness plan is ready."
+
+---
+
+# 5. DASHBOARD
+
+The dashboard must immediately answer:
+
+"What should I do today?"
+
+Header:
+
+"Good morning, [Name]"
+
+Show:
+
+Goal
+Fitness Level
+Current Streak
+Weekly Completion
+
+Hero card:
+
+TODAY'S WORKOUT
+
+Example:
+
+Chest + Triceps
+
+8 Exercises
+24 Sets
+60 min
+
+CTA:
+
+START WORKOUT
+
+Second card:
+
+TODAY'S CARDIO
+
+20 min
+Moderate intensity
+
+CTA:
+
+START CARDIO
+
+Nutrition summary:
+
+Calories
+Protein
+Carbohydrates
+Fats
+Water
+
+Progress cards:
+
+Current Weight
+Weekly Change
+Workout Streak
+Personal Records
+
+Add a weekly activity chart.
+
+Add "AI Coach Insight".
+
+Example:
+
+"You completed 4 of 5 planned sessions this week. Your chest volume increased gradually while maintaining your target rep range."
+
+---
+
+# 6. MY PLAN
+
+Create a weekly workout planner.
+
+Show:
+
+MONDAY
+Chest + Triceps
+
+TUESDAY
+Back + Biceps
+
+WEDNESDAY
+Legs + Core
+
+THURSDAY
+Shoulders + Arms
+
+FRIDAY
+Full Body + Cardio
+
+SATURDAY
+Active Recovery
+
+SUNDAY
+Rest
+
+This is example mock data only.
+
+The UI must support different training frequencies.
+
+Display:
+
+* Muscle groups
+* Exercises
+* Sets
+* Reps
+* Rest
+* Duration
+* Cardio
+* Recovery
+
+Add "Why this plan?" explanation.
+
+Example:
+
+"This split distributes training volume across the week while allowing adequate recovery between overlapping muscle groups."
+
+---
+
+# 7. WORKOUT EXECUTION
+
+Create a highly polished workout execution interface.
+
+Example:
+
+CHEST + TRICEPS
+
+Exercise 2 / 8
+
+INCLINE DUMBBELL PRESS
+
+3 × 10
+
+Display:
+
+* Target muscles
+* Secondary muscles
+* Equipment
+* Difficulty
+* Sets
+* Reps
+* Rest
+* Tempo
+
+Most important:
+
+Add a large AI COACH panel.
+
+The coach should visually demonstrate the movement.
+
+Create a premium placeholder for a 3D AI trainer.
+
+Include:
+
+"Watch Demonstration"
+
+"Start Guided Mode"
+
+"Step-by-Step"
+
+During guided mode show:
+
+STEP 1
+Starting Position
+
+STEP 2
+Grip
+
+STEP 3
+Movement
+
+STEP 4
+Peak Position
+
+STEP 5
+Controlled Return
+
+Also display:
+
+BREATHING
+"Exhale during the effort phase."
+
+COMMON MISTAKES
+
+* Excessive momentum
+* Incorrect joint position
+* Excessive load
+* Poor range of motion
+
+Add:
+
+Previous Exercise
+Complete Set
+Next Exercise
+
+After each set:
+
+"How did that set feel?"
+
+Easy
+Moderate
+Hard
+Very Hard
+
+---
+
+# 8. EXERCISE LIBRARY
+
+Create a searchable and filterable exercise database UI.
+
+Filters:
+
+* Muscle
+* Equipment
+* Difficulty
+* Movement
+* Goal
+
+Cards should show:
+
+Exercise name
+Primary muscle
+Secondary muscles
+Difficulty
+Equipment
+
+Example exercises:
+
+Chest:
+
+* Bench Press
+* Incline Dumbbell Press
+* Dumbbell Fly
+* Cable Crossover
+* Push-Up
+
+Back:
+
+* Lat Pulldown
+* Pull-Up
+* Seated Cable Row
+* Barbell Row
+* Single Arm Dumbbell Row
+
+Shoulders:
+
+* Overhead Press
+* Lateral Raise
+* Front Raise
+* Reverse Fly
+* Face Pull
+
+Biceps:
+
+* Barbell Curl
+* Dumbbell Curl
+* Hammer Curl
+* Preacher Curl
+
+Triceps:
+
+* Triceps Pushdown
+* Overhead Extension
+* Skull Crusher
+* Close Grip Bench Press
+
+Legs:
+
+* Squat
+* Leg Press
+* Romanian Deadlift
+* Leg Curl
+* Leg Extension
+* Calf Raise
+
+Core:
+
+* Plank
+* Hanging Leg Raise
+* Cable Crunch
+* Russian Twist
+* Ab Wheel Rollout
+
+Create enough mock data to make the application feel realistic.
+
+---
+
+# 9. EXERCISE DETAIL PAGE
+
+For each exercise create:
+
+Exercise title
+
+Primary muscle
+
+Secondary muscles
+
+Difficulty
+
+Equipment
+
+Movement pattern
+
+Video/3D demonstration area
+
+HOW TO PERFORM
+
+Step-by-step instructions
+
+FORM CHECKPOINTS
+
+* Spine position
+* Joint alignment
+* Range of motion
+* Tempo
+* Breathing
+
+COMMON MISTAKES
+
+SAFETY NOTES
+
+PROGRESSION
+
+REGRESSION
+
+TARGET MUSCLES
+
+Add visual muscle indicators.
+
+Add:
+
+"OPEN AI COACH"
+
+This should launch the AI demonstration interface.
+
+---
+
+# 10. AI FORM COACH
+
+This is the signature feature.
+
+Create a dedicated page called:
+
+AI FORM COACH
+
+Layout:
+
+Left:
+3D AI trainer / virtual instructor
+
+Right:
+Exercise information
+
+The AI trainer should appear as a futuristic human-like virtual coach.
+
+Use a premium visual placeholder if a real 3D model cannot be generated.
+
+Include animation controls:
+
+Play
+Pause
+Restart
+Slow Motion
+
+Instruction timeline:
+
+1. Setup
+2. Grip
+3. Starting Position
+4. Concentric Phase
+5. Peak Position
+6. Eccentric Phase
+7. Finish
+
+Add an AI voice/instruction panel.
+
+Example:
+
+"Keep your torso stable. Raise the dumbbells under control. Stop around shoulder height and slowly return to the starting position."
+
+Add:
+
+FORM CHECK
+
+Posture
+✓ Good
+
+Range of Motion
+✓ Good
+
+Tempo
+⚠ Improve
+
+Stability
+✓ Good
+
+Create a clear placeholder architecture for future camera-based pose analysis.
+
+Do NOT falsely claim that webcam analysis is already implemented if it is only a prototype.
+
+---
+
+# 11. MUSCLE ANATOMY
+
+Create an interactive anatomy explorer.
+
+Main categories:
+
+Chest
+Back
+Shoulders
+Biceps
+Triceps
+Forearms
+Abs
+Obliques
+Glutes
+Quadriceps
+Hamstrings
+Calves
+Traps
+Lower Back
+
+Display an interactive human body visual.
+
+Clicking a muscle should highlight it.
+
+Example:
+
+SHOULDERS
+
+Anterior Deltoid
+Lateral Deltoid
+Posterior Deltoid
+
+Show exercises associated with each.
+
+Create:
+
+"Train This Muscle"
+
+button.
+
+Use a high-quality anatomy-style visual or 3D placeholder.
+
+---
+
+# 12. CARDIO PLANNER
+
+Create a dedicated cardio planning page.
+
+Inputs:
+
+Goal
+Fitness Level
+Training Days
+Workout Duration
+
+Display recommended cardio sessions as configurable ranges rather than universal prescriptions.
+
+Example:
+
+BEGINNER
+
+Low-to-moderate intensity
+15–30 minute sessions
+
+INTERMEDIATE
+
+Moderate intensity
+20–40 minute sessions
+
+ADVANCED
+
+Structured moderate/high intensity sessions
+
+Include:
+
+Walking
+Incline Walking
+Cycling
+Running
+Rowing
+Elliptical
+Intervals
+
+Show weekly cardio schedule.
+
+Include explanation that cardio recommendations can be adjusted based on recovery, resistance-training workload, fitness level and individual circumstances.
+
+---
+
+# 13. NUTRITION
+
+Create a premium nutrition dashboard.
+
+Sections:
+
+Daily Calories
+Protein
+Carbohydrates
+Fats
+Water
+
+Meal plan:
+
+Breakfast
+Snack
+Lunch
+Pre-workout
+Post-workout
+Dinner
+
+Goal categories:
+
+Fat Loss
+Muscle Gain
+Maintenance
+Recomposition
+
+Diet preferences:
+
+Vegetarian
+Non-Vegetarian
+Vegan
+Eggitarian
+
+Create realistic mock meal data.
+
+Show:
+
+Meal
+Calories
+Protein
+Carbs
+Fats
+
+Add:
+
+"Generate Meal Plan"
+
+button.
+
+Nutrition content must be educational/general wellness information and should not present the application as a medical diagnosis or replacement for a qualified healthcare professional.
+
+---
+
+# 14. PROGRESS TRACKING
+
+Create:
+
+Weight chart
+
+Workout volume chart
+
+Strength chart
+
+Workout consistency chart
+
+Body measurement tracking
+
+Personal records
+
+Weekly summary
+
+Monthly summary
+
+Example:
+
+WEIGHT
+
+Week 1: 72.4kg
+Week 2: 72.0kg
+Week 3: 71.6kg
+Week 4: 71.2kg
+
+STRENGTH
+
+Bench Press
+40kg → 45kg
+
+Workout consistency:
+
+82%
+
+Add achievement cards:
+
+7 Day Streak
+10 Workouts
+First PR
+30 Day Streak
+
+---
+
+# 15. AI INSIGHTS
+
+Create an AI insights section.
+
+Examples:
+
+"Your training consistency improved 18% this month."
+
+"You have completed most of your prescribed sets within the target rep range."
+
+"Your recent sessions show increasing training volume."
+
+"Consider prioritizing recovery when fatigue remains elevated."
+
+Keep insights grounded in available mock data.
+
+Do not fabricate medical conclusions.
+
+---
+
+# 16. PROFILE
+
+Display:
+
+Name
+Goal
+Fitness Level
+Training Days
+Preferred Workout Duration
+Diet Preference
+
+Allow editing.
+
+---
+
+# 17. SETTINGS
+
+Create:
+
+Theme
+Notifications
+Workout Preferences
+Units
+
+Metric / Imperial
+
+Privacy
+
+Account
+
+---
+
+# 18. RESPONSIVE DESIGN
+
+The application must work beautifully on:
+
+Desktop
+Laptop
+Tablet
+Mobile
+
+Desktop:
+
+Persistent sidebar.
+
+Mobile:
+
+Bottom navigation.
+
+Mobile navigation:
+
+Home
+Plan
+Workout
+AI Coach
+Profile
+
+---
+
+# 19. COMPONENT ARCHITECTURE
+
+Use reusable components.
+
+Suggested structure:
+
+components/
+layout/
+navigation/
+dashboard/
+workout/
+exercise/
+ai-coach/
+anatomy/
+nutrition/
+progress/
+charts/
+ui/
+
+Create reusable components for:
+
+KPI cards
+Exercise cards
+Workout cards
+Muscle cards
+Progress charts
+AI coach panel
+Set tracker
+Exercise instructions
+Nutrition cards
+Weekly planner
+Modal dialogs
+Tabs
+Filters
+
+Avoid duplicating UI code.
+
+---
+
+# 20. DATA ARCHITECTURE
+
+For this prototype, use realistic local/mock data.
+
+Create structured TypeScript models/interfaces for:
+
+User
+FitnessProfile
+Goal
+Muscle
+Exercise
+WorkoutPlan
+WorkoutDay
+WorkoutExercise
+WorkoutSet
+CardioPlan
+Meal
+NutritionPlan
+ProgressEntry
+AIInsight
+
+Keep the data architecture ready for future backend integration.
+
+Do not hardcode everything directly inside components.
+
+---
+
+# 21. FUTURE BACKEND CONTRACT
+
+Structure the frontend so that the mock services can later be replaced with APIs.
+
+Prepare service abstractions for:
+
+authService
+userService
+workoutService
+exerciseService
+nutritionService
+progressService
+aiCoachService
+
+Future API examples:
+
+GET /api/exercises
+GET /api/muscles
+GET /api/workout-plans
+POST /api/workout-plans/generate
+GET /api/progress
+POST /api/workout-session
+POST /api/ai-coach/explain
+
+Do not implement a fake backend that pretends to be production-ready.
+
+---
+
+# 22. INTERACTION DESIGN
+
+Add smooth animations.
+
+Examples:
+
+* Sidebar transitions
+* Card hover
+* Progress bar animation
+* Exercise transitions
+* Workout completion animation
+* AI coach transitions
+* Muscle selection animation
+* Chart animation
+* Modal transitions
+
+Animations must be subtle and professional.
+
+Do not over-animate.
+
+---
+
+# 23. IMPORTANT UX PRINCIPLE
+
+The application should always answer:
+
+"WHAT SHOULD I DO NEXT?"
+
+Examples:
+
+Dashboard:
+"Start Today's Workout"
+
+Exercise:
+"Learn Correct Form"
+
+Workout:
+"Complete Next Set"
+
+Nutrition:
+"Log Meal"
+
+Progress:
+"View Your Progress"
+
+AI Coach:
+"Start Guided Exercise"
+
+---
+
+# 24. EMPTY STATES
+
+Create polished empty states.
+
+Examples:
+
+"No workout completed today."
+
+"No progress data yet."
+
+"Complete your first workout to unlock insights."
+
+"No nutrition entries yet."
+
+---
+
+# 25. ERROR STATES
+
+Create polished error states and loading skeletons.
+
+Do not leave blank screens.
+
+---
+
+# 26. ACCESSIBILITY
+
+Use:
+
+* Semantic HTML
+* Keyboard navigation
+* Accessible buttons
+* ARIA labels where necessary
+* Adequate contrast
+* Focus states
+
+---
+
+# 27. PRODUCT QUALITY BAR
+
+The final prototype should feel like a product that could be shown to:
+
+* A startup founder
+* Recruiter
+* Technical interviewer
+* Product designer
+* Investor
+
+It should NOT look like a generic CRUD project.
+
+Prioritize:
+
+1. Visual quality
+2. UX
+3. AI Coach experience
+4. Workout experience
+5. Exercise education
+6. Data architecture
+7. Responsiveness
+8. Accessibility
+
+---
+
+# 28. DEMO DATA
+
+Pre-populate the application with a realistic sample user.
+
+Example:
+
+Name:
+Alex
+
+Goal:
+Muscle Gain
+
+Level:
+Intermediate
+
+Training:
+5 days/week
+
+Workout duration:
+60 minutes
+
+Diet:
+High Protein / Non-Vegetarian
+
+Populate:
+
+* Weekly workout
+* Exercises
+* Sets
+* Reps
+* Cardio
+* Meals
+* Progress
+* AI insights
+* Achievements
+
+The application should look fully alive immediately after launch.
+
+---
+
+# 29. DO NOT DO THESE THINGS
+
+Do not create:
+
+* Generic admin-dashboard aesthetics
+* Huge empty spaces
+* Random stock-photo-heavy UI
+* Fake AI chat bubbles everywhere
+* Excessive gradients
+* Excessive animations
+* Unstructured hardcoded components
+* Fake claims about actual pose detection
+* Fake claims about medical/nutritional diagnosis
+* Broken navigation
+* Placeholder lorem ipsum
+* Empty cards
+
+---
+
+# 30. FINAL EXPERIENCE
+
+The final experience should communicate:
+
+"This is an AI fitness coach that can eventually teach me how to train correctly, generate my workout plan, explain my muscles, guide my exercises, help organize my nutrition and track my progress."
+
+Make the **AI FORM COACH** the visual centerpiece of the product.
+
+Make the application feel premium, futuristic, athletic and technically sophisticated.
+
+Build the complete frontend prototype now with realistic mock data and reusable architecture.
+
+After implementation, ensure every route is connected and navigable, all buttons have meaningful interactions, responsive layouts work, and there are no obvious placeholder sections.
